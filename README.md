@@ -60,7 +60,7 @@ Observations :
 
 ![memoire](captures/05-memoire-horssujet.png)
 
-## Réponses aux questions
+
 ## Historique du dépôt de configuration (`calculatrice-config-repo.zip`)
 ```
 e4635eb Groq : exclure le raisonnement des reponses
